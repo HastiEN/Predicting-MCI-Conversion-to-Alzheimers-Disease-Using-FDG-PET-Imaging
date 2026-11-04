@@ -1,0 +1,19 @@
+{
+  "verified_at": "2026-10-04T15:10:24.3635828+03:30",
+  "destination": "F:\\ADNI_final",
+  "verification": "SHA256 comparison of 1483 source files, followed by repair and SHA256 verification of one source file created after the base copy",
+  "status": "PASS",
+  "unresolved_mismatches": 0,
+  "whole_subject_arrays": 615,
+  "roi_subject_arrays": 615,
+  "roi_template_arrays": 2,
+  "total_subject_arrays": 1230,
+  "total_files_on_usb": 1485,
+  "total_size_gib": 7.167,
+  "usb_label": "TOSHIBA",
+  "usb_filesystem": "FAT32",
+  "usb_health_status": "Warning",
+  "free_space_gib": 7.254,
+  "repaired_file": "Hasti_Presentation_EnglishTitle_Limitations.pptx",
+  "repaired_file_sha256": "B524AC0CDFEE3DD2A41B62F55B259FC25FED4F332E8609091BF099519953D1B9"
+}

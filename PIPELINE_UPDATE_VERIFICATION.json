@@ -1,0 +1,70 @@
+{
+  "verified_at": "2026-10-04T22:35:34.3926952+03:30",
+  "package_root": "F:\\ADNI_final",
+  "status": "PASS",
+  "pipeline_version": "1.1.0",
+  "checks": {
+    "python_compile": "PASS",
+    "controlled_interrupt_and_resume": "PASS",
+    "resume_started_at_next_epoch": "PASS",
+    "optimizer_scheduler_rng_restored": "PASS",
+    "train_validation_test_csv_outputs": "PASS",
+    "whole_cache_subjects": 615,
+    "roi_cache_subjects": 615,
+    "k_folds": 5,
+    "reparse_directories": 0,
+    "stale_cache_paths": 0
+  },
+  "updated_files": [
+    {
+      "path": "main.py",
+      "sha256": "902144215F3759DEBDC9FB10DE7DFB5CC3B76D45CB3C38FC5E9000A910683DCE",
+      "bytes": 2526
+    },
+    {
+      "path": "pipeline\\config.py",
+      "sha256": "9ADE3FC0EC2F043FBE6A5DD4586698638ABED468E79D30025BE8648BA190A6F0",
+      "bytes": 4263
+    },
+    {
+      "path": "pipeline\\data.py",
+      "sha256": "5F464DF3096F34651085C0895BE269B54052D59839C5610C4CC7E8332B8A4BF5",
+      "bytes": 16293
+    },
+    {
+      "path": "pipeline\\training.py",
+      "sha256": "F23354A2D8F672A6E9011407D1A9519302E78313E5863685826992BE9D3A7726",
+      "bytes": 20127
+    },
+    {
+      "path": "pipeline\\utils.py",
+      "sha256": "CE2BE5BA258BBC1399D227FBFB83A195D71B004BCC22FB0863D2526DE2F1F254",
+      "bytes": 2928
+    },
+    {
+      "path": "pipeline\\workflow.py",
+      "sha256": "193D67AF80A544A9E09F45C4430C21DEDAEBAD6FA5A410F00896BBF279B094B6",
+      "bytes": 10635
+    },
+    {
+      "path": "README.md",
+      "sha256": "EEFD356007100A2A7432F3B2399CD838E34D5D29723139F20E84289BD1C9788F",
+      "bytes": 14054
+    },
+    {
+      "path": "requirements-lock.txt",
+      "sha256": "F517DC0462F1C9D49CFD3852AD7FD318D410177598F31E431BB537BF4813366D",
+      "bytes": 268
+    },
+    {
+      "path": "data\\metadata\\dicom_to_nifti_manifest.csv",
+      "sha256": "A7471C705C402B653621F6526AF188BD6D2C19E3779A542B045C2C1D631F019E",
+      "bytes": 395002
+    },
+    {
+      "path": "data\\metadata\\clean_615_gradcam_input_mapping.csv",
+      "sha256": "C088A4C392BF3702A273378FF2D8448F7671BD6491933C09092AE98529605DD3",
+      "bytes": 364384
+    }
+  ]
+}

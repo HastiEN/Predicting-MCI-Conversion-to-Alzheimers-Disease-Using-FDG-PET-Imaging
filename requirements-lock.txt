@@ -1,0 +1,10 @@
+# Versions used for the 2026-10-04 portability and resume validation.
+# PyTorch CUDA wheels may require the matching PyTorch package index.
+numpy==2.1.3
+pandas==2.3.3
+torch==2.11.0+cu126
+scikit-learn==1.8.0
+scipy==1.16.3
+nibabel==5.4.2
+tqdm==4.67.3
+matplotlib==3.10.8
